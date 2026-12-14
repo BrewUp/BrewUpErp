@@ -5,7 +5,7 @@ namespace BrewUp.Rest.Tests.Rest;
 
 public class TestClient(HttpClient client)
 {
-public void AddHeader(string name, string value)
+    public void AddHeader(string name, string value)
     {
         client.DefaultRequestHeaders.Add(name, value);
     }

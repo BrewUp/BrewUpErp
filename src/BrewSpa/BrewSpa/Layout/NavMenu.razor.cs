@@ -3,7 +3,7 @@
 namespace BrewSpa.Layout;
 
 public partial class NavMenu : ComponentBase, IDisposable
-{
+{ 
     protected bool CollapseNavMenu;
 
   [Inject]
